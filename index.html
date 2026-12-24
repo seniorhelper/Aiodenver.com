@@ -578,7 +578,14 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8DBEDXXCTW"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8DBEDXXCTW');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
-</head>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<meta property="og:image" content="https://aiodenver.com/og-card.jpg">
+<style>/* readability */.hero .kicker,.kicker,.stat-label{color:#5e5e5e}</style><style>/* readability */.steps-section>.section-label,#faq>.section-label,p[style*="var(--mid)"]:not(footer p){color:#5e5e5e!important}</style><style>/* readability */.form-note{color:#909090!important}footer>p:first-child{color:#5e5e5e!important}</style></head>
 <body>
 
 <!-- ─── HEADER ─── -->
@@ -765,7 +772,7 @@
 
       <button type="submit" class="submit-btn">Request Free AIO Audit →</button>
       <p class="form-note">No spam. No obligation. Denver businesses only.</p>
-    </form>
+    <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
     <div id="form-success" style="display:none;text-align:center;padding:2rem 0;">
       <p style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--accent);line-height:1.1;">We got it.</p>
       <p style="color:var(--mid);font-size:0.85rem;margin-top:0.75rem;letter-spacing:0.05em;">Expect your audit within 48 hours.</p>
@@ -777,6 +784,7 @@
 <footer>
   <p>© 2026 AIODenver.com · Powered by Eye To Ad Media · Denver, CO · <a href="tel:7202496588">720-249-6588</a></p>
   <p><a href="#faq">AIO FAQ</a> · <a href="#get-started">Free AIO Audit</a></p>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <!-- ─── INLINE FAVICON ICO (base64 embedded as meta) ─── -->
@@ -907,7 +915,7 @@ steps.forEach(s => obs.observe(s));
 
 </script>
 <script>
-/* lead forms: FormSubmit AJAX, address assembled at runtime */
+/* lead forms: sends to our own lead server */
 (function(){
   var t0=Date.now();
   function addr(el){return atob(el.getAttribute('data-a'))+String.fromCharCode(64)+atob(el.getAttribute('data-b'));}
@@ -925,7 +933,7 @@ steps.forEach(s => obs.observe(s));
       var btn=f.querySelector('[type="submit"],button:not([type])');
       if(btn){btn.disabled=true;}
       st.textContent='Sending...';
-      fetch('https://formsubmit.co/ajax/'+addr(f),{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+      fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
         .then(function(r){if(!r.ok){throw new Error('http');}return r.json();})
         .then(function(j){if(j&&(j.success===false||j.success==='false')){throw new Error('fs');}st.textContent="Sent. We'll get back to you shortly.";f.reset();})
         .catch(function(){st.textContent='That did not go through. Please call 1-800-481-8638.';})
