@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aiodenver.com/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aiodenver.com/ai-recommendation-test/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aiodenver.com/what-google-says-about-ai-search/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aiodenver.com/why-ai-names-some-denver-businesses/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

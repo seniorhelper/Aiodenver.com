@@ -1,946 +1,268 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="js-off">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AIO Denver | AI Search Optimization | Eye To Ad Media</title>
-<meta name="description" content="AI-powered search optimization for Denver businesses. AIO is revolutionizing how customers find you. Get found in ChatGPT, Gemini, Perplexity & Google AI Overviews.">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="AIO Denver — AI Search is Here. Are You In It?">
-<meta property="og:description" content="AI search is replacing traditional results. We get Denver businesses visible where it matters most.">
+<title>AIO Denver | AI Search Help Backed by Evidence</title>
+<meta name="description" content="AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://aiodenver.com/">
+<meta property="og:site_name" content="AIO Denver">
+<meta property="og:title" content="Denver asks AI. Does it name you?">
+<meta property="og:description" content="AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://aiodenver.com">
-<link rel="canonical" href="https://aiodenver.com">
-
-<!-- Favicon / ICO -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230a0a0a'/><text x='16' y='23' font-size='20' font-family='serif' font-weight='900' text-anchor='middle' fill='%2300e5ff'>A</text></svg>">
-<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' rx='32' fill='%230a0a0a'/><text x='90' y='130' font-size='110' font-family='serif' font-weight='900' text-anchor='middle' fill='%2300e5ff'>A</text></svg>">
-
+<meta property="og:url" content="https://aiodenver.com/">
+<meta property="og:image" content="https://aiodenver.com/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AIO Denver: Denver asks AI. Does it name you?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Denver asks AI. Does it name you?">
+<meta name="twitter:description" content="AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.">
+<meta name="twitter:image" content="https://aiodenver.com/og-card.jpg">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-
-<style>
-  :root {
-    --ink: #0a0a0a;
-    --paper: #f8f7f4;
-    --accent: #00e5ff;
-    --accent2: #ff3b3b;
-    --accent3: #ffe600;
-    --mid: #888;
-    --light: #e8e7e4;
-  }
-
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    overflow-x: hidden;
-  }
-
-  /* ─── HEADER ─── */
-  header {
-    padding: 2rem 6vw;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 2px solid var(--ink);
-    position: sticky;
-    top: 0;
-    background: var(--paper);
-    z-index: 100;
-  }
-
-  .logo-text {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-    letter-spacing: -0.02em;
-  }
-
-  .logo-text span {
-    color: var(--accent);
-    background: var(--ink);
-    padding: 0 4px;
-  }
-
-  nav a {
-    font-size: 0.8rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 2px solid transparent;
-    transition: border-color 0.2s;
-  }
-
-  nav a:hover { border-color: var(--accent2); }
-
-  /* ─── HERO ─── */
-  .hero {
-    padding: 10vw 6vw 6vw;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .kicker {
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--mid);
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-
-  .kicker::before {
-    content: '';
-    display: inline-block;
-    width: 28px;
-    height: 2px;
-    background: var(--accent2);
-  }
-
-  h1 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: clamp(3rem, 9vw, 8rem);
-    line-height: 0.92;
-    letter-spacing: -0.03em;
-    margin-bottom: 3rem;
-  }
-
-  h1 em {
-    font-style: normal;
-    color: var(--accent);
-    background: var(--ink);
-    padding: 0 12px;
-    display: inline-block;
-    line-height: 1;
-  }
-
-  .hero-sub {
-    font-size: clamp(1rem, 2.2vw, 1.3rem);
-    font-weight: 300;
-    max-width: 540px;
-    line-height: 1.65;
-    color: #333;
-    margin-bottom: 3rem;
-  }
-
-  .cta-btn {
-    display: inline-block;
-    background: var(--ink);
-    color: var(--paper);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 500;
-    font-size: 0.85rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    text-decoration: none;
-    padding: 1rem 2.5rem;
-    border: 2px solid var(--ink);
-    transition: background 0.2s, color 0.2s;
-  }
-
-  .cta-btn:hover { background: var(--accent); color: var(--ink); border-color: var(--accent); }
-
-  /* ─── STAT BAR ─── */
-  .stat-bar {
-    border-top: 2px solid var(--ink);
-    border-bottom: 2px solid var(--ink);
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin: 0;
-  }
-
-  .stat-item {
-    padding: 3rem 6vw;
-    border-right: 2px solid var(--ink);
-  }
-
-  .stat-item:last-child { border-right: none; }
-
-  .stat-num {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: clamp(2.5rem, 6vw, 5rem);
-    line-height: 1;
-    letter-spacing: -0.03em;
-  }
-
-  .stat-num.cyan { color: var(--accent); background: var(--ink); padding: 0 8px; display: inline-block; }
-  .stat-num.red { color: var(--accent2); }
-  .stat-num.yellow { color: var(--accent3); background: var(--ink); padding: 0 8px; display: inline-block; }
-
-  .stat-label {
-    font-size: 0.75rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--mid);
-    margin-top: 0.75rem;
-    font-weight: 400;
-  }
-
-  /* ─── STEPS ─── */
-  .steps-section {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 10vw 6vw;
-  }
-
-  .section-label {
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--mid);
-    margin-bottom: 5rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-
-  .section-label::before {
-    content: '';
-    display: inline-block;
-    width: 28px;
-    height: 2px;
-    background: var(--ink);
-  }
-
-  .step {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 4vw;
-    align-items: start;
-    padding: 5rem 0;
-    border-top: 1px solid var(--light);
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
-  }
-
-  .step.visible { opacity: 1; transform: translateY(0); }
-
-  .step-left { position: relative; }
-
-  .step-number {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: clamp(6rem, 15vw, 14rem);
-    line-height: 0.85;
-    letter-spacing: -0.05em;
-    color: var(--light);
-    user-select: none;
-  }
-
-  .step-tag {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    font-size: 0.65rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    font-weight: 500;
-    color: var(--mid);
-  }
-
-  .step-right {}
-
-  .step-headline {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: clamp(1.8rem, 4vw, 3.2rem);
-    line-height: 1.08;
-    letter-spacing: -0.02em;
-    margin-bottom: 1.5rem;
-  }
-
-  .step-headline mark {
-    background: none;
-    color: var(--accent2);
-  }
-
-  .step-body {
-    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
-    line-height: 1.75;
-    color: #444;
-    max-width: 520px;
-    margin-bottom: 2rem;
-  }
-
-  .step-accent-bar {
-    height: 4px;
-    width: 60px;
-    margin-bottom: 2rem;
-  }
-
-  .bar-cyan { background: var(--accent); }
-  .bar-red { background: var(--accent2); }
-  .bar-yellow { background: var(--accent3); }
-  .bar-ink { background: var(--ink); }
-
-  /* Chart containers */
-  .chart-wrap {
-    background: var(--ink);
-    padding: 1.5rem;
-    margin-top: 1.5rem;
-    max-width: 480px;
-  }
-
-  .chart-wrap canvas { display: block; }
-
-  .chart-title {
-    font-size: 0.65rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--mid);
-    margin-bottom: 1rem;
-    font-weight: 400;
-  }
-
-  /* ─── DIVIDER QUOTE ─── */
-  .big-quote {
-    border-top: 2px solid var(--ink);
-    border-bottom: 2px solid var(--ink);
-    padding: 7vw 6vw;
-    background: var(--ink);
-  }
-
-  .big-quote blockquote {
-    font-family: 'Playfair Display', serif;
-    font-weight: 700;
-    font-size: clamp(1.8rem, 5vw, 4rem);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    color: var(--paper);
-    max-width: 900px;
-    margin: 0 auto;
-  }
-
-  .big-quote blockquote span { color: var(--accent); }
-
-  /* ─── CTA SECTION ─── */
-  .cta-section {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 10vw 6vw;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6vw;
-    align-items: center;
-  }
-
-  .cta-left h2 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: clamp(2.5rem, 6vw, 5rem);
-    line-height: 0.95;
-    letter-spacing: -0.03em;
-    margin-bottom: 1.5rem;
-  }
-
-  .cta-left h2 span {
-    color: var(--accent);
-    background: var(--ink);
-    padding: 0 8px;
-    display: inline-block;
-  }
-
-  .cta-left p {
-    font-size: 1rem;
-    line-height: 1.7;
-    color: #444;
-    margin-bottom: 2.5rem;
-    max-width: 400px;
-  }
-
-  .cta-right {
-    background: var(--ink);
-    padding: 3rem;
-  }
-
-  .cta-right label {
-    display: block;
-    font-size: 0.65rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--mid);
-    margin-bottom: 0.4rem;
-    font-weight: 500;
-  }
-
-  .cta-right input,
-  .cta-right select {
-    width: 100%;
-    background: transparent;
-    border: none;
-    border-bottom: 1px solid #333;
-    color: var(--paper);
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
-    font-weight: 300;
-    padding: 0.6rem 0;
-    margin-bottom: 1.8rem;
-    outline: none;
-    transition: border-color 0.2s;
-    -webkit-appearance: none;
-  }
-
-  .cta-right input:focus,
-  .cta-right select:focus { border-color: var(--accent); }
-
-  .cta-right select option { background: var(--ink); color: var(--paper); }
-
-  .submit-btn {
-    width: 100%;
-    background: var(--accent);
-    color: var(--ink);
-    border: none;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.8rem;
-    font-weight: 500;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    padding: 1.1rem;
-    cursor: pointer;
-    transition: background 0.2s;
-  }
-
-  .submit-btn:hover { background: var(--accent3); }
-
-  .form-note {
-    font-size: 0.7rem;
-    color: #555;
-    margin-top: 0.8rem;
-    letter-spacing: 0.05em;
-    text-align: center;
-  }
-
-  /* ─── FOOTER ─── */
-  footer {
-    border-top: 2px solid var(--ink);
-    padding: 2.5rem 6vw;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-  }
-
-  footer p {
-    font-size: 0.75rem;
-    color: var(--mid);
-    letter-spacing: 0.05em;
-  }
-
-  footer a {
-    color: var(--ink);
-    font-weight: 500;
-    text-decoration: none;
-    border-bottom: 1px solid var(--ink);
-  }
-
-  footer a:hover { color: var(--accent2); border-color: var(--accent2); }
-
-  /* ─── RESPONSIVE ─── */
-  @media (max-width: 768px) {
-    .stat-bar { grid-template-columns: 1fr; }
-    .stat-item { border-right: none; border-bottom: 2px solid var(--ink); }
-    .stat-item:last-child { border-bottom: none; }
-    .step { grid-template-columns: 1fr; gap: 1.5rem; }
-    .step-number { font-size: clamp(5rem, 20vw, 8rem); }
-    .cta-section { grid-template-columns: 1fr; }
-    footer { flex-direction: column; text-align: center; }
-  }
-
-  /* ─── SCROLL ANIMATION OBSERVER ─── */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  /* ─── FAQ ─── */
-  .faq-section { max-width: 1100px; margin: 0 auto; padding: 0 6vw 10vw; }
-  .faq-section .section-label { margin-bottom: 2.5rem; }
-  .faq-q { border-top: 2px solid var(--ink); padding: 1.4rem 0; }
-  .faq-q:last-child { border-bottom: 2px solid var(--ink); }
-  .faq-q summary { cursor: pointer; font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.3; }
-  .faq-q p { margin-top: 1rem; font-size: clamp(0.95rem, 1.8vw, 1.05rem); line-height: 1.75; color: #444; max-width: 760px; }
-</style>
-
-<!-- JSON-LD Schema -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://aiodenver.com/#org",
-      "name": "AIO Denver",
-      "url": "https://aiodenver.com",
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "Eye To Ad Media",
-        "url": "https://eyetoad.com"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://aiodenver.com/#website",
-      "url": "https://aiodenver.com",
-      "name": "AIO Denver",
-      "publisher": { "@id": "https://aiodenver.com/#org" }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://aiodenver.com/#webpage",
-      "url": "https://aiodenver.com",
-      "name": "AIO Denver — AI Search Optimization for Denver Businesses",
-      "description": "AI-powered search optimization (AIO) that gets Denver businesses cited in ChatGPT, Gemini, Perplexity & Google AI Overviews.",
-      "isPartOf": { "@id": "https://aiodenver.com/#website" }
-    },
-    {
-      "@type": "Service",
-      "name": "AIO — AI Search Optimization",
-      "provider": { "@id": "https://aiodenver.com/#org" },
-      "areaServed": { "@type": "City", "name": "Denver", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      "description": "Structured content strategy that gets your business cited as the answer in AI-powered search engines including ChatGPT, Gemini, and Google AI Overviews."
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is AIO (AI Search Optimization)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AIO stands for AI Search Optimization — the practice of structuring your website content so it gets cited as the answer in AI-powered search tools like ChatGPT, Google AI Overviews, and Perplexity."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does AI search matter for Denver businesses?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A growing share of searches now show an AI-generated answer before the regular results. If your business isn't cited in those answers, competitors who are cited get that attention instead. AIO works to make your business a source AI tools can confidently reference."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is AIO different from traditional SEO?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Traditional SEO focuses on ranking in the blue links. AIO focuses on being cited in the AI-generated answer box above those links — where attention is now focused and clicks are won."
-          }
-        },
-    {
-      "@type": "Question",
-      "name": "Does schema markup guarantee that AI tools will cite my business?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Schema markup (structured data such as Organization, LocalBusiness, Service and FAQPage) helps search engines and AI systems understand who you are, what you do and where you do it. It is one input among many. AI answers also weigh how clearly your pages answer real questions, whether other reputable sites mention you, and whether your business details match across the web. Nobody can promise a citation, but clean structured data removes guesswork for the systems reading your site."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I check whether AI tools mention my business?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ask the questions your customers ask. Try prompts like “who does [your service] in Denver” in ChatGPT, Perplexity, Gemini and Google (where an AI Overview may appear). Note whether your business is named and which websites are cited as sources; Perplexity and AI Overviews show their links directly. Answers change from day to day and from person to person, so repeat the same prompts monthly and look for trends rather than reacting to a single result."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I still need a Google Business Profile if I am focused on AI search?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. For local searches, Google Maps, the local pack and Google’s AI features all lean on the business information Google already holds about you, and your Google Business Profile is the main place you control that information. Keep the name, phone, hours, categories, services and service area accurate, add real photos, and respond to reviews. Accurate local data is the foundation that both traditional and AI-driven search build on."
-      }
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://aiodenver.com/#org",
+   "name": "AIO Denver",
+   "url": "https://aiodenver.com/",
+   "logo": "https://aiodenver.com/icons/app-512.png",
+   "telephone": "+1-800-481-8638",
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Eye To Ad Media",
+    "url": "https://eyetoad.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://aiodenver.com/#website",
+   "url": "https://aiodenver.com/",
+   "name": "AIO Denver",
+   "publisher": {
+    "@id": "https://aiodenver.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://aiodenver.com/#webpage",
+   "url": "https://aiodenver.com/",
+   "name": "AIO Denver | AI Search Help Backed by Evidence",
+   "description": "AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.",
+   "isPartOf": {
+    "@id": "https://aiodenver.com/#website"
+   },
+   "dateModified": "2026-12-24"
+  },
+  {
+   "@type": "Service",
+   "name": "AI search optimization (AIO)",
+   "serviceType": "AI search optimization",
+   "provider": {
+    "@id": "https://aiodenver.com/#org"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "Denver",
+    "containedInPlace": {
+     "@type": "State",
+     "name": "Colorado"
     }
-  ]
+   },
+   "description": "Baseline testing of AI answers, corrections to business facts, first-hand content and repeat measurement for local businesses. No guaranteed rankings or citations."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aiodenver.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is AIO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AIO here means AI search optimization: improving the pages, business facts and reputation that AI tools draw on when someone asks them who to hire. It covers Google's AI features and assistants such as ChatGPT, Gemini and Perplexity."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is AIO different from SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For Google, it mostly is SEO. Google&rsquo;s own guide says its AI features run on the same core ranking and quality systems. The extra work is checking what each assistant says about you, fixing wrong facts, and finding which outside sites those answers cite."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does schema markup guarantee that AI tools will cite my business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says structured data is not required for its AI features and there is no special AI schema. We still add accurate markup, because it can make a page eligible for rich results. We treat it as housekeeping."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I check whether AI tools mention my business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask the questions your customers ask, three times each, in a fresh chat. Log who gets named and which sites are cited. Our free recommendation test writes the prompts and adds up the score for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I still need a Google Business Profile?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google&rsquo;s guide names Business Profiles as a way for local companies to appear in AI responses. In a November 2026 Hyperlocal Marketing study, 93% of Google AI Mode answers about contractors cited Business Profiles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you promise I will be recommended?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, and nobody honestly can. The assistants decide what to say, and their answers change from run to run. We can promise the work, the dates and the before-and-after log."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you only work with Denver businesses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We are headquartered in Denver and grow businesses worldwide. The examples on this site are local because that is the market we know best."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8DBEDXXCTW"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8DBEDXXCTW');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
-<meta name="twitter:card" content="summary_large_image">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
-<link rel="manifest" href="/site.webmanifest">
 <script src="/install.js" defer></script>
 <script src="/lead-send.js" defer></script>
-<meta property="og:image" content="https://aiodenver.com/og-card.jpg">
-<style>/* readability */.hero .kicker,.kicker,.stat-label{color:#5e5e5e}</style><style>/* readability */.steps-section>.section-label,#faq>.section-label,p[style*="var(--mid)"]:not(footer p){color:#5e5e5e!important}</style><style>/* readability */.form-note{color:#909090!important}footer>p:first-child{color:#5e5e5e!important}</style></head>
+</head>
 <body>
-
-<!-- ─── HEADER ─── -->
-<header>
-  <div class="logo-text">AIO<span>DENVER</span></div>
-  <nav>
-    <a href="#get-started">Get Started →</a>
-  </nav>
-</header>
-
-<!-- ─── HERO ─── -->
-<section class="hero">
-  <div class="kicker">AI Search Optimization — Denver, CO</div>
-  <h1>Search<br>just <em>changed</em><br>forever.</h1>
-  <p class="hero-sub">
-    AI is now answering your customers' questions before they ever click a link. If you're not in the answer — you don't exist. AIO gets you there.
-  </p>
-  <a href="#get-started" class="cta-btn">See If You Qualify</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-in">
+  <a class="logo-text" href="/" aria-label="AIO Denver home">AIO<span>DENVER</span></a>
+  <a class="top-call" href="tel:18004818638">1-800-481-8638</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav" id="site-nav" aria-label="Main"><a href="/#service">What we do</a><a href="/ai-recommendation-test/">Test your business</a><a href="/what-google-says-about-ai-search/">What Google says</a><a href="/why-ai-names-some-denver-businesses/">The evidence</a><a href="#get-started">Free audit</a><a class="tel" href="tel:18004818638">1-800-481-8638</a></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero">
+  <div>
+    <div class="kicker">AIO Denver: AI search optimization</div>
+    <h1>Denver asks AI.<br>Does it <em>name you?</em></h1>
+    <p class="hero-sub">We help Denver businesses become easier for AI to find, check and recommend.</p>
+    <div class="btns"><a class="cta-btn" href="#get-started">Get my free audit</a><a class="cta-btn alt" href="tel:18004818638">Call 1-800-481-8638</a></div>
+  </div>
+  <div class="tally" role="group" aria-label="Example score card, not real results">
+    <p class="q">&ldquo;Who should I call for a leaking roof in Park Hill?&rdquo;</p>
+    <table><thead><tr><th scope="col">Same question, asked 3 times</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead><tbody>
+    <tr><th scope="row">Roofer A</th><td class="y">Named</td><td class="y">Named</td><td class="y">Named</td></tr>
+    <tr><th scope="row">Roofer B</th><td class="y">Named</td><td class="n">No</td><td class="y">Named</td></tr>
+    <tr class="me"><th scope="row">You</th><td class="n">No</td><td class="y">Named</td><td class="n">No</td></tr>
+    </tbody></table>
+    <p class="cap">Made-up example. <a href="/ai-recommendation-test/">Run the real one on your business</a>.</p>
+  </div>
 </section>
-
-<!-- ─── STAT BAR ─── -->
 <div class="stat-bar">
-  <div class="stat-item">
-    <div class="stat-num cyan">58%</div>
-    <div class="stat-label">of Google searches now end with zero clicks — AI answers them</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num red">3×</div>
-    <div class="stat-label">more trust placed in AI-cited sources vs. traditional ranked results</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num yellow">#0</div>
-    <div class="stat-label">The new position to win — the AI Overview above all search results</div>
-  </div>
+  <div class="stat-item"><div class="stat-num cyan">45%</div><div class="stat-label">of US adults surveyed had used AI tools for local business recommendations, up from 6% a year earlier.<small><a href="https://www.brightlocal.com/research/local-consumer-review-survey/" rel="noopener">BrightLocal, 2026</a>, 1,002 adults</small></div></div>
+  <div class="stat-item"><div class="stat-num red">33 of 226</div><div class="stat-label">sampled Denver home service listings were named by ChatGPT at least once.<small><a href="https://www.digitalinformationworld.com/2026/12/chatgpt-home-service-business-visibility-study_01027695844.html" rel="noopener">Tokino, November 2026</a>, company-funded study, published as a paid post</small></div></div>
+  <div class="stat-item"><div class="stat-num yellow">46%</div><div class="stat-label">of the contractors ChatGPT named showed up all three times the same question was asked.<small><a href="https://www.cantechletter.com/newswires/new-study-from-hyperlocal-marketing-of-9600-ai-answers-shows-how-chatgpt-and-google-ai-pick-contractors/" rel="noopener">Hyperlocal Marketing, November 2026</a>, 100 US cities</small></div></div>
 </div>
 
-<!-- ─── STEPS ─── -->
-<section class="steps-section">
-  <div class="section-label">How It Works</div>
-
-  <!-- STEP 1 -->
-  <div class="step" id="step1">
-    <div class="step-left">
-      <div class="step-number">01</div>
-      <div class="step-tag">The Shift</div>
-    </div>
-    <div class="step-right">
-      <div class="step-accent-bar bar-cyan"></div>
-      <h2 class="step-headline">AI has <mark>replaced</mark> the search bar.</h2>
-      <p class="step-body">
-        ChatGPT. Gemini. Perplexity. Google AI Overviews. Your customers are asking AI for recommendations — and AI is citing specific businesses as the answer. Traditional SEO got you to page one. AIO gets you cited as <em>the authority</em>.
-      </p>
-      <div class="chart-wrap">
-        <div class="chart-title">AI Search Adoption — U.S. Monthly Active Users (Millions)</div>
-        <canvas id="chart1" height="160"></canvas>
-      </div>
-    </div>
-  </div>
-
-  <!-- STEP 2 -->
-  <div class="step" id="step2">
-    <div class="step-left">
-      <div class="step-number">02</div>
-      <div class="step-tag">The Audit</div>
-    </div>
-    <div class="step-right">
-      <div class="step-accent-bar bar-red"></div>
-      <h2 class="step-headline">We find every gap <mark>AI sees</mark> in your site.</h2>
-      <p class="step-body">
-        Most websites were built for human readers and old-school crawlers. AI models read differently — they pull structured data, E-E-A-T signals, schema markup, and topical authority clusters. Our audit scores your current AIO visibility and maps exactly what's missing.
-      </p>
-      <div class="chart-wrap">
-        <div class="chart-title">Typical Client AIO Score — Before vs. After</div>
-        <canvas id="chart2" height="160"></canvas>
-      </div>
-    </div>
-  </div>
-
-  <!-- STEP 3 -->
-  <div class="step" id="step3">
-    <div class="step-left">
-      <div class="step-number">03</div>
-      <div class="step-tag">The Build</div>
-    </div>
-    <div class="step-right">
-      <div class="step-accent-bar bar-yellow"></div>
-      <h2 class="step-headline">We build the content <mark>AI trusts</mark>.</h2>
-      <p class="step-body">
-        Schema. FAQ frameworks. Entity authority. Structured answer blocks. We engineer your content so AI models treat your business as the definitive local source. Every page becomes a citation magnet — built once, earning attention continuously.
-      </p>
-      <div class="chart-wrap">
-        <div class="chart-title">AI Citation Sources by Content Type (%)</div>
-        <canvas id="chart3" height="160"></canvas>
-      </div>
-    </div>
-  </div>
-
-  <!-- STEP 4 -->
-  <div class="step" id="step4">
-    <div class="step-left">
-      <div class="step-number">04</div>
-      <div class="step-tag">The Result</div>
-    </div>
-    <div class="step-right">
-      <div class="step-accent-bar bar-ink"></div>
-      <h2 class="step-headline">Your business becomes <mark>the answer.</mark></h2>
-      <p class="step-body">
-        When someone in Denver asks an AI "who should I call for [your service]" — your name comes up. Not a competitor. Not a directory. You. That's AIO working. We track citations, monitor AI visibility, and keep you at the top as the landscape evolves.
-      </p>
-    </div>
-  </div>
-
+<section class="wrap band" id="service">
+  <h2>What we do</h2>
+  <p class="lead">AIO is not a secret code for robots. It is finding out what AI says about you now, fixing what it gets wrong, and giving it better evidence to work with.</p>
+  <div class="step"><div class="step-number" aria-hidden="true">01</div><div><div class="bar"></div><h3>Measure what AI says today</h3><p>We ask real buyer questions in ChatGPT, Gemini, Perplexity and Google. Each one runs three times. You get a log showing who was named, which sites were cited, and every wrong fact about you.</p></div></div>
+  <div class="step"><div class="step-number" aria-hidden="true">02</div><div><div class="bar r"></div><h3>Fix the facts and the plumbing</h3><p>We correct your Google Business Profile and the listings that matter. We check that Google can index your pages and show a snippet, which its AI features require.</p></div></div>
+  <div class="step"><div class="step-number" aria-hidden="true">03</div><div><div class="bar y"></div><h3>Publish what only you know</h3><p>Think of your real prices, your photos, and the way you replace a swamp cooler with central air in a 1950s brick ranch. We interview you and build pages around that, because anyone can publish generic tips.</p></div></div>
+  <div class="step"><div class="step-number" aria-hidden="true">04</div><div><div class="bar k"></div><h3>Run the same test again</h3><p>Same prompts, same three runs, new date. If the numbers did not move, you will see that too.</p></div></div>
 </section>
 
-<!-- ─── FAQ ─── -->
-<section class="faq-section" id="faq">
-  <div class="section-label">AIO Questions, Answered</div>
-    <details class="faq-q">
-      <summary>What is AIO (AI Search Optimization)?</summary>
-      <p>AIO stands for AI Search Optimization — the practice of structuring your website content so it gets cited as the answer in AI-powered search tools like ChatGPT, Google AI Overviews, and Perplexity.</p>
-    </details>
-    <details class="faq-q">
-      <summary>Why does AI search matter for Denver businesses?</summary>
-      <p>A growing share of searches now show an AI-generated answer before the regular results. If your business isn't cited in those answers, competitors who are cited get that attention instead. AIO works to make your business a source AI tools can confidently reference.</p>
-    </details>
-    <details class="faq-q">
-      <summary>How is AIO different from traditional SEO?</summary>
-      <p>Traditional SEO focuses on ranking in the blue links. AIO focuses on being cited in the AI-generated answer box above those links — where attention is now focused and clicks are won.</p>
-    </details>
-    <details class="faq-q">
-      <summary>Does schema markup guarantee that AI tools will cite my business?</summary>
-      <p>No. Schema markup (structured data such as Organization, LocalBusiness, Service and FAQPage) helps search engines and AI systems understand who you are, what you do and where you do it. It is one input among many. AI answers also weigh how clearly your pages answer real questions, whether other reputable sites mention you, and whether your business details match across the web. Nobody can promise a citation, but clean structured data removes guesswork for the systems reading your site.</p>
-    </details>
-    <details class="faq-q">
-      <summary>How can I check whether AI tools mention my business?</summary>
-      <p>Ask the questions your customers ask. Try prompts like “who does [your service] in Denver” in ChatGPT, Perplexity, Gemini and Google (where an AI Overview may appear). Note whether your business is named and which websites are cited as sources; Perplexity and AI Overviews show their links directly. Answers change from day to day and from person to person, so repeat the same prompts monthly and look for trends rather than reacting to a single result.</p>
-    </details>
-    <details class="faq-q">
-      <summary>Do I still need a Google Business Profile if I am focused on AI search?</summary>
-      <p>Yes. For local searches, Google Maps, the local pack and Google’s AI features all lean on the business information Google already holds about you, and your Google Business Profile is the main place you control that information. Keep the name, phone, hours, categories, services and service area accurate, add real photos, and respond to reviews. Accurate local data is the foundation that both traditional and AI-driven search build on.</p>
-    </details>
+<div class="big-quote"><div class="wrap"><p>Nobody can guarantee you a spot in an AI answer. You can become <span>an easier business to recommend.</span></p></div></div>
+
+<section class="wrap band art" id="first-30-days">
+  <h2 style="margin-top:0">Your first 30 days</h2>
+  <p>This is the usual order. A site with indexing trouble or a suspended Business Profile starts there instead.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="First 30 days plan"><table>
+  <thead><tr><th scope="col">When</th><th scope="col">What we do</th><th scope="col">What you do</th><th scope="col">What you have at the end</th></tr></thead><tbody>
+  <tr><th scope="row">Days 1 to 5</th><td>Pick 8 to 10 buyer prompts with you. Run each three times per assistant. Check indexing, snippets and Business Profile.</td><td>Give us access, and tell us your best jobs and your real service area.</td><td>A dated baseline and a list of wrong facts</td></tr>
+  <tr><th scope="row">Days 6 to 12</th><td>Correct hours, services, categories and contact details on your site, your profile and the listings AI cited.</td><td>Approve changes. Confirm licenses and prices we may publish.</td><td>One consistent set of facts</td></tr>
+  <tr><th scope="row">Days 13 to 24</th><td>Interview you, then rewrite or build one or two pages for the jobs you most want.</td><td>A 30-minute call, plus photos from real jobs.</td><td>Pages with first-hand detail</td></tr>
+  <tr><th scope="row">Days 25 to 30</th><td>Set up a plain way to ask every customer for a review. Run the baseline prompts again.</td><td>Start asking. Every customer, not just the happy ones.</td><td>A second log and a plan for month two</td></tr>
+  </tbody></table></div>
+  <p>Do not expect 30 days to change every answer. Pages need time to be crawled, and reviews build slowly. The first month is about accuracy, a baseline you can trust, and the first pages worth citing.</p>
+  <h3>What we will not sell you</h3>
+  <ul><li>A guaranteed ranking or a guaranteed AI mention.</li><li>Paid or fake reviews, or planted mentions of your name.</li><li>Dozens of near-copy pages with the neighborhood swapped.</li><li>An llms.txt file as a way into Google. Google Search ignores it.</li></ul>
 </section>
 
-<!-- ─── QUOTE BREAK ─── -->
-<div class="big-quote">
-  <blockquote>
-    "The businesses that win the next decade won't just rank on Google — they'll be <span>cited as the answer</span> by every AI your customers trust."
-  </blockquote>
-</div>
-
-<!-- ─── CTA SECTION ─── -->
-<section class="cta-section" id="get-started">
-  <div class="cta-left">
-    <div class="kicker" style="margin-bottom:1.5rem;">Start Here</div>
-    <h2>Is your business <span>AI-visible</span>?</h2>
-    <p>We run a free AIO visibility audit for Denver businesses. Takes 48 hours. No pitch until you see real data.</p>
-    <p style="font-size:0.75rem;color:var(--mid);letter-spacing:0.05em;">
-      Powered by AI search optimization experts at <a href="https://eyetoad.com/aio-seo-system/" target="_blank" rel="noopener" style="color:var(--ink);font-weight:500;border-bottom:1px solid var(--ink);">Eye To Ad Media</a> · Denver, CO
-    </p>
+<section class="wrap band">
+  <h2>Check us before you call us</h2>
+  <div class="guides">
+    <a href="/ai-recommendation-test/"><h3>Test your own business</h3><p>Get ten prompts written for your trade and neighborhood, a score sheet and a result you can print.</p></a>
+    <a href="/what-google-says-about-ai-search/"><h3>What Google actually says</h3><p>Google&rsquo;s AI guide in plain English, sorted into do, optional and skip.</p></a>
+    <a href="/why-ai-names-some-denver-businesses/"><h3>Why AI names some businesses</h3><p>What the 2026 studies found, who paid for them, and what they do not prove.</p></a>
   </div>
+</section>
+
+<section class="wrap band" id="faq"><h2>Straight answers</h2><div class="faqs"><details class="faq-q"><summary>What is AIO?</summary><p>AIO here means AI search optimization: improving the pages, business facts and reputation that AI tools draw on when someone asks them who to hire. It covers Google's AI features and assistants such as ChatGPT, Gemini and Perplexity.</p></details>
+<details class="faq-q"><summary>How is AIO different from SEO?</summary><p>For Google, it mostly is SEO. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google&rsquo;s own guide</a> says its AI features run on the same core ranking and quality systems. The extra work is checking what each assistant says about you, fixing wrong facts, and finding which outside sites those answers cite.</p></details>
+<details class="faq-q"><summary>Does schema markup guarantee that AI tools will cite my business?</summary><p>No. Google says structured data is not required for its AI features and there is no special AI schema. We still add accurate markup, because it can make a page eligible for rich results. We treat it as housekeeping.</p></details>
+<details class="faq-q"><summary>How can I check whether AI tools mention my business?</summary><p>Ask the questions your customers ask, three times each, in a fresh chat. Log who gets named and which sites are cited. Our <a href="/ai-recommendation-test/">free recommendation test</a> writes the prompts and adds up the score for you.</p></details>
+<details class="faq-q"><summary>Do I still need a Google Business Profile?</summary><p>Yes. Google&rsquo;s guide names Business Profiles as a way for local companies to appear in AI responses. In a <a href="https://www.cantechletter.com/newswires/new-study-from-hyperlocal-marketing-of-9600-ai-answers-shows-how-chatgpt-and-google-ai-pick-contractors/" rel="noopener">November 2026 Hyperlocal Marketing study</a>, 93% of Google AI Mode answers about contractors cited Business Profiles.</p></details>
+<details class="faq-q"><summary>Can you promise I will be recommended?</summary><p>No, and nobody honestly can. The assistants decide what to say, and their answers change from run to run. We can promise the work, the dates and the before-and-after log.</p></details>
+<details class="faq-q"><summary>Do you only work with Denver businesses?</summary><p>No. We are headquartered in Denver and grow businesses worldwide. The examples on this site are local because that is the market we know best.</p></details>
+</div></section>
+<section class="wrap cta-section" id="get-started">
+  <div class="cta-left"><div class="kicker">Start here</div><h2>Is your business <span>AI-visible?</span></h2><p>Ask for a free AIO visibility audit. Expect it within 48 hours. No pitch until you see real data.</p><p>We have been at this since 2012, with a 5.0 average across 60 Google reviews and an A+ BBB accredited rating. See the full <a href="https://eyetoad.com/aio-seo-system/" rel="noopener">Eye To Ad Media AIO and SEO system</a>.</p>
+    <p>Prefer to talk? <a href="tel:18004818638"><strong>1-800-481-8638</strong></a></p></div>
   <div class="cta-right">
-    <form id="aio-form" method="post" data-fs data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">
-<input type="hidden" name="_subject" value="New lead — aiodenver.com">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
+    <form id="aio-form" method="post" data-fs toolname="request_ai_visibility_audit" tooldescription="Ask AIO Denver for a free audit of how AI assistants and Google describe a business. A person replies; nothing is purchased.">
+<input type="hidden" name="_subject" value="New lead - aiodenver.com">
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
-      <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" placeholder="Jane Smith" required>
-
-      <label for="biz">Business Name</label>
-      <input type="text" id="biz" name="biz" placeholder="Denver Roofing Co." required>
-
-      <label for="phone">Phone</label>
-      <input type="tel" id="phone" name="phone" placeholder="720-555-0100" required>
-
-      <label for="interest">Primary Goal</label>
-      <select id="interest" name="interest">
-        <option value="">— Select One —</option>
-        <option>Get cited in Google AI Overviews</option>
-        <option>Show up in ChatGPT answers</option>
-        <option>Full AIO + SEO strategy</option>
-        <option>Competitor is outranking me everywhere</option>
+      <label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Jane Smith" required>
+      <label for="biz">Business name</label><input type="text" id="biz" name="biz" autocomplete="organization" placeholder="Denver Roofing Co." required>
+      <label for="website">Website (optional)</label><input type="text" id="website" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" toolparamdescription="Business website address, if it has one">
+      <label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="720-555-0100" required>
+      <label for="interest">Primary goal</label>
+      <select id="interest" name="interest" toolparamdescription="What the business most wants help with">
+        <option value="">Select one</option><option>Show up in Google AI Overviews</option><option>Show up in ChatGPT answers</option><option>Full AIO + SEO strategy</option><option>Fix wrong facts AI says about us</option>
       </select>
-
-      <button type="submit" class="submit-btn">Request Free AIO Audit →</button>
-      <p class="form-note">No spam. No obligation. Denver businesses only.</p>
-    <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
-    <div id="form-success" style="display:none;text-align:center;padding:2rem 0;">
-      <p style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--accent);line-height:1.1;">We got it.</p>
-      <p style="color:var(--mid);font-size:0.85rem;margin-top:0.75rem;letter-spacing:0.05em;">Expect your audit within 48 hours.</p>
-    </div>
+      <button type="submit" class="submit-btn">Request my free AIO audit</button>
+      <p class="fs-status" role="status" aria-live="polite"></p>
+      <p class="form-note">No obligation.</p>
+      <p class="form-legal">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p>
+    </form>
   </div>
 </section>
-
-<!-- ─── FOOTER ─── -->
-<footer>
-  <p>© 2026 AIODenver.com · Powered by Eye To Ad Media · Denver, CO · <a href="tel:7202496588">720-249-6588</a></p>
-  <p><a href="#faq">AIO FAQ</a> · <a href="#get-started">Free AIO Audit</a></p>
+</main>
+<footer><div class="wrap">
+  <div class="f">
+    <p>© 2026 AIODenver.com · Powered by Eye To Ad Media · Headquartered in Denver, growing businesses worldwide</p>
+    <p><a href="tel:18004818638">1-800-481-8638</a> · Local line <a href="tel:17202496588">720-249-6588</a></p>
+  </div>
+  <div class="links"><a href="/#service">What we do</a><a href="/ai-recommendation-test/">Test your business</a><a href="/what-google-says-about-ai-search/">What Google says</a><a href="/why-ai-names-some-denver-businesses/">The evidence</a></div>
 <div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
-</footer>
-
-<!-- ─── INLINE FAVICON ICO (base64 embedded as meta) ─── -->
-<script>
-// Programmatically create a favicon blob for SERP display
-(function(){
-  const canvas = document.createElement('canvas');
-  canvas.width = 32; canvas.height = 32;
-  const ctx = canvas.getContext('2d');
-  ctx.fillStyle = '#0a0a0a';
-  ctx.beginPath();
-  ctx.roundRect(0,0,32,32,6);
-  ctx.fill();
-  ctx.fillStyle = '#00e5ff';
-  ctx.font = 'bold 22px Georgia, serif';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText('A', 16, 17);
-  const link = document.querySelector("link[rel='icon'][type='image/x-icon']") || document.createElement('link');
-  link.rel = 'icon';
-  link.href = canvas.toDataURL('image/png');
-  document.head.appendChild(link);
-})();
-
-// ─── CHARTS ───
-document.addEventListener('DOMContentLoaded', () => {
-  const dark = '#0a0a0a';
-  const paper = '#f8f7f4';
-  const cyan = '#00e5ff';
-  const red = '#ff3b3b';
-  const yellow = '#ffe600';
-  const mid = '#555';
-
-  Chart.defaults.color = '#888';
-  Chart.defaults.font.family = "'DM Sans', sans-serif";
-  Chart.defaults.font.size = 11;
-
-  // Chart 1 — AI adoption bar
-  new Chart(document.getElementById('chart1'), {
-    type: 'bar',
-    data: {
-      labels: ['Jan 23', 'Jul 23', 'Jan 24', 'Jul 24', 'Jan 25'],
-      datasets: [{
-        label: 'AI Search MAUs',
-        data: [45, 120, 210, 380, 620],
-        backgroundColor: [cyan+'33', cyan+'55', cyan+'77', cyan+'aa', cyan],
-        borderColor: cyan,
-        borderWidth: 1,
-        borderRadius: 2
-      }]
-    },
-    options: {
-      responsive: true,
-      plugins: { legend: { display: false } },
-      scales: {
-        x: { grid: { color: '#222' }, ticks: { color: '#888' } },
-        y: { grid: { color: '#222' }, ticks: { color: '#888' } }
-      }
-    }
-  });
-
-  // Chart 2 — before/after radar
-  new Chart(document.getElementById('chart2'), {
-    type: 'radar',
-    data: {
-      labels: ['Schema', 'E-E-A-T', 'FAQ Depth', 'Entities', 'Citations', 'Topical Auth'],
-      datasets: [
-        {
-          label: 'Before AIO',
-          data: [20, 30, 15, 25, 10, 20],
-          backgroundColor: red + '22',
-          borderColor: red,
-          borderWidth: 1.5,
-          pointBackgroundColor: red
-        },
-        {
-          label: 'After AIO',
-          data: [85, 80, 90, 88, 82, 92],
-          backgroundColor: cyan + '22',
-          borderColor: cyan,
-          borderWidth: 1.5,
-          pointBackgroundColor: cyan
-        }
-      ]
-    },
-    options: {
-      responsive: true,
-      plugins: { legend: { labels: { color: '#888', boxWidth: 10 } } },
-      scales: {
-        r: {
-          grid: { color: '#222' },
-          angleLines: { color: '#222' },
-          ticks: { display: false },
-          pointLabels: { color: '#888', font: { size: 10 } }
-        }
-      }
-    }
-  });
-
-  // Chart 3 — doughnut
-  new Chart(document.getElementById('chart3'), {
-    type: 'doughnut',
-    data: {
-      labels: ['Structured FAQ', 'Schema Markup', 'Long-form Guides', 'Other'],
-      datasets: [{
-        data: [38, 27, 22, 13],
-        backgroundColor: [cyan, yellow, red, '#333'],
-        borderColor: dark,
-        borderWidth: 3
-      }]
-    },
-    options: {
-      responsive: true,
-      cutout: '65%',
-      plugins: {
-        legend: { position: 'bottom', labels: { color: '#888', boxWidth: 10, padding: 12 } }
-      }
-    }
-  });
-});
-
-// ─── SCROLL OBSERVER ───
-const steps = document.querySelectorAll('.step');
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.15 });
-steps.forEach(s => obs.observe(s));
-
-</script>
-<script>
-/* lead forms: sends to our own lead server */
-(function(){
-  var t0=Date.now();
-  function addr(el){return atob(el.getAttribute('data-a'))+String.fromCharCode(64)+atob(el.getAttribute('data-b'));}
-  document.querySelectorAll('a.eml').forEach(function(a){var e=addr(a);a.href='mailto:'+e;if(!a.textContent.trim())a.textContent=e;});
-  document.querySelectorAll('form[data-fs]').forEach(function(f){
-    f.addEventListener('submit',function(ev){
-      ev.preventDefault();
-      var st=f.querySelector('.fs-status');
-      if(!st){st=document.createElement('p');st.className='fs-status';st.setAttribute('role','status');st.setAttribute('aria-live','polite');st.style.marginTop='10px';f.appendChild(st);}
-      var hp=f.querySelector('[name="_honey"]');
-      if(hp&&hp.value){return;}
-      if(Date.now()-t0<3500){st.textContent='Give the form a moment, then send again.';return;}
-      var bad=[].filter.call(f.querySelectorAll('[required]'),function(i){return !String(i.value||'').trim();});
-      if(bad.length){st.textContent='Please fill in the required fields.';bad[0].focus();return;}
-      var btn=f.querySelector('[type="submit"],button:not([type])');
-      if(btn){btn.disabled=true;}
-      st.textContent='Sending...';
-      fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
-        .then(function(r){if(!r.ok){throw new Error('http');}return r.json();})
-        .then(function(j){if(j&&(j.success===false||j.success==='false')){throw new Error('fs');}st.textContent="Sent. We'll get back to you shortly.";f.reset();})
-        .catch(function(){st.textContent='That did not go through. Please call 1-800-481-8638.';})
-        .then(function(){if(btn){btn.disabled=false;}});
-    });
-  });
-})();
-</script>
+</div></footer>
+<script src="/site.js"></script>
+<script src="/lead-source.js"></script>
 </body>
 </html>

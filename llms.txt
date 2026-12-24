@@ -1,7 +1,10 @@
 # AIO Denver
 
-> AI-powered search optimization for Denver businesses. AIO is revolutionizing how customers find you. Get found in ChatGPT, Gemini, Perplexity & Google AI Overviews.
+> AI search optimization for Denver businesses: baseline testing of AI answers, corrected business facts, first-hand content and repeat measurement. No guaranteed rankings or citations. Headquartered in Denver, growing businesses worldwide. Phone 1-800-481-8638.
 
 ## Pages
 
-- [AIO Denver | AI Search Optimization | Eye To Ad Media](https://aiodenver.com/): AI-powered search optimization for Denver businesses. AIO is revolutionizing how customers find you. Get found in ChatGPT, Gemini, Perplexity & Google AI Overviews.
+- [AIO Denver](https://aiodenver.com/): AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.
+- [AI recommendation test](https://aiodenver.com/ai-recommendation-test/): Free test for Denver businesses: get ten buyer prompts for your trade and neighborhood, log three runs each, and see how often AI names you. No signup.
+- [What Google says about AI search](https://aiodenver.com/what-google-says-about-ai-search/): Google's AI optimization guide, sorted into do, optional and skip, with what each item means for a Denver business and five common myths corrected.
+- [Why AI names some Denver businesses](https://aiodenver.com/why-ai-names-some-denver-businesses/): What four 2026 studies say about who AI recommends, including 226 Denver listings, plus what is only correlation and what to fix first.
