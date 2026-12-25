@@ -12,14 +12,14 @@
 <meta property="og:description" content="AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aiodenver.com/">
-<meta property="og:image" content="https://aiodenver.com/og-card.jpg">
+<meta property="og:image" content="https://aiodenver.com/og-drawers.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AIO Denver: Denver asks AI. Does it name you?">
+<meta property="og:image:alt" content="A wall of card catalog drawers with one blank card pulled out. Denver asks AI. Does it name you?">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Denver asks AI. Does it name you?">
 <meta name="twitter:description" content="AIO Denver helps local businesses get found and named by AI. See what we do, your first 30 days, and a free test you can run on your own business today.">
-<meta name="twitter:image" content="https://aiodenver.com/og-card.jpg">
+<meta name="twitter:image" content="https://aiodenver.com/og-drawers.jpg">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -165,22 +165,32 @@
   <nav class="nav" id="site-nav" aria-label="Main"><a href="/#service">What we do</a><a href="/ai-recommendation-test/">Test your business</a><a href="/what-google-says-about-ai-search/">What Google says</a><a href="/why-ai-names-some-denver-businesses/">The evidence</a><a href="#get-started">Free audit</a><a class="tel" href="tel:18004818638">1-800-481-8638</a></nav>
 </div></header>
 <main id="main">
-<section class="wrap hero">
-  <div>
+<section class="pull" aria-label="AI search optimization in Denver">
+  <div class="scene" aria-hidden="true">
+    <picture><source media="(max-width:560px)" srcset="/img/drawers-phone.webp" width="725" height="1625"><source media="(max-width:1000px)" srcset="/img/drawers-tablet.webp" width="1120" height="1300"><img class="wall" src="/img/drawers.webp" alt="" width="1600" height="900" fetchpriority="high"></picture>
+  </div>
+  <canvas aria-hidden="true"></canvas>
+  <div class="scene front">
+    <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" data-src="/img/pull.mp4" width="620" height="640"></video>
+    <img class="openshot" alt="" aria-hidden="true" width="620" height="640" data-src="/img/open.webp" data-phone="/img/open-phone.webp">
+    <div class="world"><div class="pcd">
+      <p class="pcd-q"></p>
+      <label class="pcd-l" for="card-biz">Call:</label><input id="card-biz" type="text" maxlength="40" autocomplete="organization" placeholder="your business here" enterkeyhint="go">
+      <p class="pcd-note" aria-live="polite">Blank. Should that be your name?</p>
+      <button type="button" class="pcd-go">Find out free</button>
+    </div></div>
+  </div>
+  <div class="wrap pull-copy">
     <div class="kicker">AIO Denver: AI search optimization</div>
     <h1>Denver asks AI.<br>Does it <em>name you?</em></h1>
     <p class="hero-sub">We help Denver businesses become easier for AI to find, check and recommend.</p>
-    <div class="btns"><a class="cta-btn" href="#get-started">Get my free audit</a><a class="cta-btn alt" href="tel:18004818638">Call 1-800-481-8638</a></div>
+    <div class="btns"><a class="cta-btn pull-cta" href="#get-started">Get my free audit</a><a class="cta-btn alt" href="tel:18004818638"><span>Call</span> 1-800-481-8638</a></div>
+    <div class="ask">
+      <p class="asked" aria-hidden="true">&ldquo;Who fixes a leaking roof in Park Hill?&rdquo;</p>
+      <div class="chips" role="group" aria-label="Pull a card for another question"><button type="button" class="chip" aria-pressed="true" data-q="Who fixes a leaking roof in Park Hill?">Leaking roof</button><button type="button" class="chip" aria-pressed="false" data-q="Who can fix my furnace tonight in Aurora?">Dead furnace</button><button type="button" class="chip" aria-pressed="false" data-q="Is there a gentle dentist near Wash Park?">Gentle dentist</button></div>
+    </div>
   </div>
-  <div class="tally" role="group" aria-label="Example score card, not real results">
-    <p class="q">&ldquo;Who should I call for a leaking roof in Park Hill?&rdquo;</p>
-    <table><thead><tr><th scope="col">Same question, asked 3 times</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead><tbody>
-    <tr><th scope="row">Roofer A</th><td class="y">Named</td><td class="y">Named</td><td class="y">Named</td></tr>
-    <tr><th scope="row">Roofer B</th><td class="y">Named</td><td class="n">No</td><td class="y">Named</td></tr>
-    <tr class="me"><th scope="row">You</th><td class="n">No</td><td class="y">Named</td><td class="n">No</td></tr>
-    </tbody></table>
-    <p class="cap">Made-up example. <a href="/ai-recommendation-test/">Run the real one on your business</a>.</p>
-  </div>
+  <p class="pull-cap">Illustration, not a real AI answer</p>
 </section>
 <div class="stat-bar">
   <div class="stat-item"><div class="stat-num cyan">45%</div><div class="stat-label">of US adults surveyed had used AI tools for local business recommendations, up from 6% a year earlier.<small><a href="https://www.brightlocal.com/research/local-consumer-review-survey/" rel="noopener">BrightLocal, 2026</a>, 1,002 adults</small></div></div>
@@ -191,10 +201,20 @@
 <section class="wrap band" id="service">
   <h2>What we do</h2>
   <p class="lead">AIO is not a secret code for robots. It is finding out what AI says about you now, fixing what it gets wrong, and giving it better evidence to work with.</p>
-  <div class="step"><div class="step-number" aria-hidden="true">01</div><div><div class="bar"></div><h3>Measure what AI says today</h3><p>We ask real buyer questions in ChatGPT, Gemini, Perplexity and Google. Each one runs three times. You get a log showing who was named, which sites were cited, and every wrong fact about you.</p></div></div>
-  <div class="step"><div class="step-number" aria-hidden="true">02</div><div><div class="bar r"></div><h3>Fix the facts and the plumbing</h3><p>We correct your Google Business Profile and the listings that matter. We check that Google can index your pages and show a snippet, which its AI features require.</p></div></div>
-  <div class="step"><div class="step-number" aria-hidden="true">03</div><div><div class="bar y"></div><h3>Publish what only you know</h3><p>Think of your real prices, your photos, and the way you replace a swamp cooler with central air in a 1950s brick ranch. We interview you and build pages around that, because anyone can publish generic tips.</p></div></div>
-  <div class="step"><div class="step-number" aria-hidden="true">04</div><div><div class="bar k"></div><h3>Run the same test again</h3><p>Same prompts, same three runs, new date. If the numbers did not move, you will see that too.</p></div></div>
+  <div class="deck">
+  <article class="ix ix1"><span class="ix-tab">Step 1</span><h3>Measure what AI says today</h3><p>We ask real buyer questions in ChatGPT, Gemini, Perplexity and Google. Each one runs three times. You get a log showing who was named, which sites were cited, and every wrong fact about you.</p>
+    <div class="tally" role="group" aria-label="Example score card, not real results">
+      <p class="q">&ldquo;Who should I call for a leaking roof in Park Hill?&rdquo;</p>
+      <table><thead><tr><th scope="col">Same question, asked 3 times</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead><tbody>
+      <tr><th scope="row">Roofer A</th><td class="y">Named</td><td class="y">Named</td><td class="y">Named</td></tr>
+      <tr><th scope="row">Roofer B</th><td class="y">Named</td><td class="n">No</td><td class="y">Named</td></tr>
+      <tr class="me"><th scope="row">You</th><td class="n">No</td><td class="y">Named</td><td class="n">No</td></tr>
+      </tbody></table>
+      <p class="cap">Made-up example. <a href="/ai-recommendation-test/">Run the real one on your business</a>.</p></article>
+  <article class="ix ix2"><span class="ix-tab">Step 2</span><h3>Fix the facts and the plumbing</h3><p>We correct your Google Business Profile and the listings that matter. We check that Google can index your pages and show a snippet, which its AI features require.</p></article>
+  <article class="ix ix3"><span class="ix-tab">Step 3</span><h3>Publish what only you know</h3><p>Think of your real prices, your photos, and the way you replace a swamp cooler with central air in a 1950s brick ranch. We interview you and build pages around that, because anyone can publish generic tips.</p></article>
+  <article class="ix ix4"><span class="ix-tab">Step 4</span><h3>Run the same test again</h3><p>Same prompts, same three runs, new date. If the numbers did not move, you will see that too.</p></article>
+  </div>
 </section>
 
 <div class="big-quote"><div class="wrap"><p>Nobody can guarantee you a spot in an AI answer. You can become <span>an easier business to recommend.</span></p></div></div>
@@ -202,16 +222,38 @@
 <section class="wrap band art" id="first-30-days">
   <h2 style="margin-top:0">Your first 30 days</h2>
   <p>This is the usual order. A site with indexing trouble or a suspended Business Profile starts there instead.</p>
-  <div class="scroll" tabindex="0" role="region" aria-label="First 30 days plan"><table>
+  <div class="scroll stack"><table>
   <thead><tr><th scope="col">When</th><th scope="col">What we do</th><th scope="col">What you do</th><th scope="col">What you have at the end</th></tr></thead><tbody>
-  <tr><th scope="row">Days 1 to 5</th><td>Pick 8 to 10 buyer prompts with you. Run each three times per assistant. Check indexing, snippets and Business Profile.</td><td>Give us access, and tell us your best jobs and your real service area.</td><td>A dated baseline and a list of wrong facts</td></tr>
-  <tr><th scope="row">Days 6 to 12</th><td>Correct hours, services, categories and contact details on your site, your profile and the listings AI cited.</td><td>Approve changes. Confirm licenses and prices we may publish.</td><td>One consistent set of facts</td></tr>
-  <tr><th scope="row">Days 13 to 24</th><td>Interview you, then rewrite or build one or two pages for the jobs you most want.</td><td>A 30-minute call, plus photos from real jobs.</td><td>Pages with first-hand detail</td></tr>
-  <tr><th scope="row">Days 25 to 30</th><td>Set up a plain way to ask every customer for a review. Run the baseline prompts again.</td><td>Start asking. Every customer, not just the happy ones.</td><td>A second log and a plan for month two</td></tr>
+  <tr><th scope="row">Days 1 to 5</th><td data-l="What we do">Pick 8 to 10 buyer prompts with you. Run each three times per assistant. Check indexing, snippets and Business Profile.</td><td data-l="What you do">Give us access, and tell us your best jobs and your real service area.</td><td data-l="What you have at the end">A dated baseline and a list of wrong facts</td></tr>
+  <tr><th scope="row">Days 6 to 12</th><td data-l="What we do">Correct hours, services, categories and contact details on your site, your profile and the listings AI cited.</td><td data-l="What you do">Approve changes. Confirm licenses and prices we may publish.</td><td data-l="What you have at the end">One consistent set of facts</td></tr>
+  <tr><th scope="row">Days 13 to 24</th><td data-l="What we do">Interview you, then rewrite or build one or two pages for the jobs you most want.</td><td data-l="What you do">A 30-minute call, plus photos from real jobs.</td><td data-l="What you have at the end">Pages with first-hand detail</td></tr>
+  <tr><th scope="row">Days 25 to 30</th><td data-l="What we do">Set up a plain way to ask every customer for a review. Run the baseline prompts again.</td><td data-l="What you do">Start asking. Every customer, not just the happy ones.</td><td data-l="What you have at the end">A second log and a plan for month two</td></tr>
   </tbody></table></div>
   <p>Do not expect 30 days to change every answer. Pages need time to be crawled, and reviews build slowly. The first month is about accuracy, a baseline you can trust, and the first pages worth citing.</p>
   <h3>What we will not sell you</h3>
   <ul><li>A guaranteed ranking or a guaranteed AI mention.</li><li>Paid or fake reviews, or planted mentions of your name.</li><li>Dozens of near-copy pages with the neighborhood swapped.</li><li>An llms.txt file as a way into Google. Google Search ignores it.</li></ul>
+</section>
+
+<section class="wrap band" id="card-check">
+  <h2>What is on your card right now?</h2>
+  <p class="lead">Six quick questions about the things an AI answer can draw on. Your gaps come back as a to-do list.</p>
+  <div class="cc">
+    <div class="cc-q">
+<fieldset class="ck" data-fix="Claim or complete your Google Business Profile"><legend>Is your Google Business Profile claimed and filled in?</legend><div class="ck-a"><label><input type="radio" name="ck-gbp" value="y"><span>Yes</span></label><label><input type="radio" name="ck-gbp" value="n"><span>No</span></label><label><input type="radio" name="ck-gbp" value="u"><span>Not sure</span></label></div></fieldset>
+<fieldset class="ck" data-fix="Make your phone, hours and services match everywhere"><legend>Are your phone, hours and services the same everywhere you are listed?</legend><div class="ck-a"><label><input type="radio" name="ck-nap" value="y"><span>Yes</span></label><label><input type="radio" name="ck-nap" value="n"><span>No</span></label><label><input type="radio" name="ck-nap" value="u"><span>Not sure</span></label></div></fieldset>
+<fieldset class="ck" data-fix="Build one real page for the job you want most"><legend>Does your best job have its own page, with real prices and your own photos?</legend><div class="ck-a"><label><input type="radio" name="ck-job" value="y"><span>Yes</span></label><label><input type="radio" name="ck-job" value="n"><span>No</span></label><label><input type="radio" name="ck-job" value="u"><span>Not sure</span></label></div></fieldset>
+<fieldset class="ck" data-fix="Ask every customer for a review, not just the happy ones"><legend>Do you ask every customer for a review?</legend><div class="ck-a"><label><input type="radio" name="ck-rev" value="y"><span>Yes</span></label><label><input type="radio" name="ck-rev" value="n"><span>No</span></label><label><input type="radio" name="ck-rev" value="u"><span>Not sure</span></label></div></fieldset>
+<fieldset class="ck" data-fix="Check that Google can index your pages and show a snippet"><legend>Do you know Google can index your pages and show a snippet?</legend><div class="ck-a"><label><input type="radio" name="ck-idx" value="y"><span>Yes</span></label><label><input type="radio" name="ck-idx" value="n"><span>No</span></label><label><input type="radio" name="ck-idx" value="u"><span>Not sure</span></label></div></fieldset>
+<fieldset class="ck" data-fix="Ask the assistants about yourself and log what they say"><legend>Have you asked an AI tool about your business this month?</legend><div class="ck-a"><label><input type="radio" name="ck-ask" value="y"><span>Yes</span></label><label><input type="radio" name="ck-ask" value="n"><span>No</span></label><label><input type="radio" name="ck-ask" value="u"><span>Not sure</span></label></div></fieldset>
+    </div>
+    <div class="cc-card" aria-live="polite">
+      <p class="cc-name">Your business</p>
+      <p class="cc-sum">Answer a question and your list starts here.</p>
+      <ol class="cc-list"></ol>
+      <div class="btns"><a class="cta-btn cc-go" href="#get-started">Send my list for a free audit</a></div>
+      <p class="cc-small">This is a checklist, not a score. It cannot tell you what an assistant will say. <a href="/ai-recommendation-test/">Run the real test</a> for that.</p>
+    </div>
+  </div>
 </section>
 
 <section class="wrap band">
@@ -233,16 +275,20 @@
 </div></section>
 <section class="wrap cta-section" id="get-started">
   <div class="cta-left"><div class="kicker">Start here</div><h2>Is your business <span>AI-visible?</span></h2><p>Ask for a free AIO visibility audit. Expect it within 48 hours. No pitch until you see real data.</p><p>We have been at this since 2012, with a 5.0 average across 60 Google reviews and an A+ BBB accredited rating. See the full <a href="https://eyetoad.com/aio-seo-system/" rel="noopener">Eye To Ad Media AIO and SEO system</a>.</p>
+    <h3 class="nx-h">What happens next</h3>
+    <ol class="nx"><li>We ask the assistants real buyer questions about your trade.</li><li>You get your visibility audit within 48 hours.</li><li>You decide what to do with it. No obligation.</li></ol>
     <p>Prefer to talk? <a href="tel:18004818638"><strong>1-800-481-8638</strong></a></p></div>
   <div class="cta-right">
+    <p class="with-card" id="with-card" hidden></p>
     <form id="aio-form" method="post" data-fs toolname="request_ai_visibility_audit" tooldescription="Ask AIO Denver for a free audit of how AI assistants and Google describe a business. A person replies; nothing is purchased.">
 <input type="hidden" name="_subject" value="New lead - aiodenver.com">
+<input type="hidden" name="card_check" id="f-card">
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
       <label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Jane Smith" required>
       <label for="biz">Business name</label><input type="text" id="biz" name="biz" autocomplete="organization" placeholder="Denver Roofing Co." required>
       <label for="website">Website (optional)</label><input type="text" id="website" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" toolparamdescription="Business website address, if it has one">
       <label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="720-555-0100" required>
-      <label for="interest">Primary goal</label>
+      <label for="interest">Primary goal (optional)</label>
       <select id="interest" name="interest" toolparamdescription="What the business most wants help with">
         <option value="">Select one</option><option>Show up in Google AI Overviews</option><option>Show up in ChatGPT answers</option><option>Full AIO + SEO strategy</option><option>Fix wrong facts AI says about us</option>
       </select>
@@ -254,6 +300,7 @@
   </div>
 </section>
 </main>
+<div class="bar-m" hidden><a href="#get-started">Free audit</a><a href="tel:18004818638">Call now</a></div>
 <footer><div class="wrap">
   <div class="f">
     <p>© 2026 AIODenver.com · Powered by Eye To Ad Media · Headquartered in Denver, growing businesses worldwide</p>
@@ -263,6 +310,9 @@
 <div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </div></footer>
 <script src="/site.js"></script>
+<script src="/hero.js"></script>
+<script src="/card.js"></script>
 <script src="/lead-source.js"></script>
+<div class="zw-foot"><a href="https://eyetoad.com/" rel="noopener"><span class="zw-beat" aria-hidden="true">&#10084;</span><span>Need a website?</span></a></div>
 </body>
 </html>

@@ -18,16 +18,16 @@
       var st = f.querySelector(".fs-status");
       var hp = f.querySelector('[name="_honey"]');
       if (hp && hp.value) { return; }
-      if (Date.now() - t0 < 3500) { st.textContent = "Give the form a moment, then send again."; return; }
-      var bad = [].filter.call(f.querySelectorAll("[required]"), function (i) { return !String(i.value || "").trim(); });
+            var bad = [].filter.call(f.querySelectorAll("[required]"), function (i) { return !String(i.value || "").trim(); });
       if (bad.length) { st.textContent = "Please fill in the required fields."; bad[0].focus(); return; }
       var old = f.querySelector(".lead-rescue"); if (old) { old.remove(); }
       var btn = f.querySelector('[type="submit"]');
-      btn.disabled = true;
+      btn.disabled = true; st.classList.remove("fs-done");
       st.textContent = "Sending...";
-      fetch("https://clients.eyetoad.com/lead/send.php", { method: "POST", headers: { Accept: "application/json" }, body: new FormData(f) })
+      /* Autofill can finish in a second or two. Hold those briefly instead of asking for a second click. */
+      new Promise(function (go) { setTimeout(go, Math.max(0, 3500 - (Date.now() - t0))); }).then(function () { return fetch("https://clients.eyetoad.com/lead/send.php", { method: "POST", headers: { Accept: "application/json" }, body: new FormData(f) }); })
         .then(function (r) { if (!r.ok) { throw new Error("http"); } return r.json(); })
-        .then(function (j) { if (j && (j.success === false || j.success === "false")) { throw new Error("fs"); } st.textContent = "Sent. We'll get back to you shortly."; f.reset(); })
+        .then(function (j) { if (j && (j.success === false || j.success === "false")) { throw new Error("fs"); } st.textContent = "Sent. We'll get back to you shortly."; st.classList.add("fs-done"); f.reset(); })
         .catch(function () { st.textContent = "That did not go through. Please call 1-800-481-8638."; })
         .then(function () { btn.disabled = false; });
     });
